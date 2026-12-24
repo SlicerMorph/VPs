@@ -1,6 +1,6 @@
 {
-  "uuid": "e2152152-969b-4165-80fb-d6a43a3f103a",
-  "json_url": "https://js2.jetstream-cloud.org:8001/vp-staging/e2152152-969b-4165-80fb-d6a43a3f103a.vp.json?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d16527123c7f4cc98384010de685487c%2F20261224%2FRegionOne%2Fs3%2Faws4_request&X-Amz-Date=20261224T142328Z&X-Amz-Expires=7200&X-Amz-SignedHeaders=host&X-Amz-Signature=01181717728123f915b054b80279efb01b496d271f00e74887c06f1dff306de3",
-  "png_url": "https://js2.jetstream-cloud.org:8001/vp-staging/e2152152-969b-4165-80fb-d6a43a3f103a.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d16527123c7f4cc98384010de685487c%2F20261224%2FRegionOne%2Fs3%2Faws4_request&X-Amz-Date=20261224T142328Z&X-Amz-Expires=7200&X-Amz-SignedHeaders=host&X-Amz-Signature=73fa0ec2cca7bf771d7e386ce55f5ee0ac88b48f44c10a2ef00db4245e3c95df",
-  "expires_at": "2026-12-24T16:23:28Z"
+  "uuid": "c71cf8c1-f85c-4afb-ad95-49a43202885e",
+  "json_url": "https://js2.jetstream-cloud.org:8001/vp-staging/c71cf8c1-f85c-4afb-ad95-49a43202885e.vp.json?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d16527123c7f4cc98384010de685487c%2F20261224%2FRegionOne%2Fs3%2Faws4_request&X-Amz-Date=20261224T201126Z&X-Amz-Expires=7200&X-Amz-SignedHeaders=host&X-Amz-Signature=081f731a70aa9dc4f54feec85d06322f010bb9cd0519994c928c36680e23a17b",
+  "png_url": "https://js2.jetstream-cloud.org:8001/vp-staging/c71cf8c1-f85c-4afb-ad95-49a43202885e.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=d16527123c7f4cc98384010de685487c%2F20261224%2FRegionOne%2Fs3%2Faws4_request&X-Amz-Date=20261224T201126Z&X-Amz-Expires=7200&X-Amz-SignedHeaders=host&X-Amz-Signature=52a98ad6295a53736d89acab954d23e886dfd569d2bb852d733f224906634c66",
+  "expires_at": "2026-12-24T22:11:26Z"
 }
